@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Snap, a case study by Manuel Vanegas</title>
+  <meta name="description" content="Product UX for Expense Snap, an open-source, privacy-first Android expense tracker that keeps every record on the device.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Manuel Vanegas">
+  <meta property="og:url" content="https://ManuelVanegas13.github.io/Manuel-Portfolio/projects/expense-snap.html">
+  <meta property="og:title" content="Expense Snap — Product / app UX">
+  <meta property="og:description" content="An open source, privacy-first Android app that turns receipts into logged expenses.">
+  <meta property="og:image" content="https://ManuelVanegas13.github.io/Manuel-Portfolio/images/og/og-expense-snap.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Expense Snap — Product / app UX">
+  <meta name="twitter:description" content="An open source, privacy-first Android app that turns receipts into logged expenses.">
+  <meta name="twitter:image" content="https://ManuelVanegas13.github.io/Manuel-Portfolio/images/og/og-expense-snap.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-name" href="../index.html">Manuel Vanegas</a>
+      <div class="nav-links">
+        <a class="back" href="../index.html#projects">Portfolio</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch theme" title="Toggle light and dark">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><g stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><line x1="12" y1="2.6" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="21.4"/><line x1="2.6" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="21.4" y2="12"/><line x1="5.2" y1="5.2" x2="6.9" y2="6.9"/><line x1="17.1" y1="17.1" x2="18.8" y2="18.8"/><line x1="18.8" y1="5.2" x2="17.1" y2="6.9"/><line x1="6.9" y1="17.1" x2="5.2" y2="18.8"/></g></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1 · HERO -->
+  <header class="case-hero">
+    <div class="wrap reveal">
+      <span class="section-label">Product / app UX</span>
+      <h1>Near zero effort expense tracking that never leaves your phone: product UX for Expense Snap</h1>
+      <p class="subtitle">An open source, privacy first Android app. Snap a receipt or share an email and it logs the expense for you, no typing. The reading, the categorizing, and the dashboard all run on your phone.</p>
+      <dl class="meta-grid">
+        <div><dt>My role</dt><dd>Product and UX designer</dd></div>
+        <div><dt>Scope</dt><dd>Flows, screens, interaction design</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Platform</dt><dd>Android, open source</dd></div>
+      </dl>
+      <figure class="phone-hero"><img src="../images/expense-snap/dashboard-week.png" alt="The weekly dashboard: total spend and a category breakdown"><figcaption>The weekly dashboard: total spend and a category breakdown</figcaption></figure>
+    </div>
+  </header>
+
+  <!-- 2 · OVERVIEW -->
+  <section>
+    <div class="wrap">
+      <div class="row">
+        <div class="row-text prose">
+<span class="section-label">Project overview</span>
+      <h2>Expense tracking without the hassle.</h2>
+      <p class="lede">Photograph a paper receipt or share an email one from your inbox, and get a fully logged expense back in seconds: vendor, date, amount, category, payment method, no typing. Everything happens on the phone. No account, no cloud, no company holding your data.</p>
+      <p>It&rsquo;s a free, open source app, and privacy isn&rsquo;t a feature here, it&rsquo;s the whole point. That shaped every screen I designed: the interface itself has to earn your trust.</p>
+      <p><strong>Why it&rsquo;s here:</strong> it&rsquo;s a pure product UX problem. Make capture effortless, make the automation feel trustworthy, and hand people real control over their own money, all inside tight technical limits.</p>
+        </div>
+        <figure class="row-media phone"><img src="../images/expense-snap/review.png" alt="The review screen, with every field editable before saving"><figcaption>The review screen, with every field editable before saving</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · EXPLORATION / DISCOVERY -->
+  <section>
+    <div class="wrap">
+      <div class="row reverse">
+        <div class="row-text prose">
+<span class="section-label">Exploration &amp; discovery</span>
+      <h2>Two failure points, one insight.</h2>
+      <p>This one has real groundwork behind it. Before I drew anything, I mapped it out: how people track spending today and where it falls apart, the jobs the main user needs done, and who&rsquo;d actually open the app. Everything after traces back to that.</p>
+      <p><strong>The problem.</strong> Most people rebuild spending from memory, spreadsheets, and a pile of receipts. Paper gets lost before it&rsquo;s recorded, email receipts get buried, and manual entry is slow enough that people quietly give up. Even apps that capture receipts guess the category badly and never learn from the fix.</p>
+      <p><strong>Who it&rsquo;s for.</strong> Individuals and small business owners who want to see where their money goes, without paying for a subscription or keeping up a spreadsheet. It could help accountants with messy client books too, but everyday people are who it&rsquo;s built for first.</p>
+      <p><strong>The insight that set the direction.</strong> The two biggest leaks are lost paper and forgotten emails. Cover both, a photo for paper and a quick share for email, and tracking with almost no effort finally becomes realistic. That pairing became the backbone of the product.</p>
+      <p><strong>Six moments that had to be easy.</strong> The same six situations kept coming up: I paid cash, I have a paper receipt, I got an email receipt, the app read something wrong, I want a quick look at my spending, or I need to fix something I saved earlier. Those six became the checklist the design had to nail.</p>
+        </div>
+        <figure class="row-media phone"><img src="../images/expense-snap/capture.png" alt="The camera detecting a receipt in the frame"><figcaption>The camera detecting a receipt in the frame</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · DESIGN PROCESS -->
+  <section>
+    <div class="wrap">
+      <div class="intro-split">
+        <span class="section-label">Design process</span>
+        <h2>Designing for capture, trust, and control.</h2>
+        <div class="intro-body prose"><p>Every screen chased the same three things: instant capture, automation you can trust, and control that stays with the user. The limits, fully offline, on the phone, no accounts, actually helped; they pushed everything toward simple. I built the flows in Figma, rough frames to finished screens, and spent the most time on the review and error states, because that&rsquo;s where trust is won or lost.</p></div>
+      </div>
+      <div class="psteps">
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">1</span>
+            <h3>Single tap capture, three ways in</h3>
+            <p>The camera opens in one tap from the home screen, because the whole battle is catching a receipt before it gets lost. You can also share an email receipt to the app straight from your inbox, and enter cash by hand when there is no receipt at all. Photo, email, cash: the three real ways money leaves your hands.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/capture.png" alt="The camera detecting a receipt in the frame"><figcaption>The camera detecting a receipt in the frame</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">2</span>
+            <h3>An editable review step that also teaches</h3>
+            <p>The app never just trusts what it read. Every capture lands on a review screen where you can fix any field, including the category, before it saves. That is the heart of the trust: you see and correct what it read. And that fix does double duty, because correcting a category quietly teaches the app to do better next time.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/review.png" alt="The review screen, with every field editable before saving"><figcaption>The review screen, with every field editable before saving</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">3</span>
+            <h3>Categorization that gets smarter through use</h3>
+            <p>The app guesses the category by matching the store&rsquo;s name against a list of keywords, all on the phone. Fix a wrong guess once, and that store is filed under the right category from then on. So the annoying part, correcting a mistake, is the exact thing that makes the next guess better. No cloud, no AI training, just a simple loop the person controls.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/category-mgmt.png" alt="Managing categories and the keywords behind them"><figcaption>Managing categories and the keywords behind them</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">4</span>
+            <h3>A dashboard you can read at a glance</h3>
+            <p>The dashboard defaults to a weekly view with total spend and a category pie chart, switchable to monthly and yearly. The goal is a five second read of where the money is going, not a spreadsheet. It updates the moment a record changes.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/dashboard-month.png" alt="The dashboard switched to a monthly view"><figcaption>The dashboard switched to a monthly view</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">5</span>
+            <h3>Full control over saved records</h3>
+            <p>People can open a list of individual expenses, edit any field, or delete a record, with the dashboard recalculating immediately. This ties the trust together: the app does the work on its own, but you always have the final say over your own history. The edit screen reuses the review layout, so everything feels consistent.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/edit-delete.png" alt="Editing a saved expense"><figcaption>Editing a saved expense</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">6</span>
+            <h3>Errors, empty states, and privacy made visible</h3>
+            <p>Blurry photos, failed scans, and receipts the app can&rsquo;t read each get a clear message and a way forward, retake or type it in, never a dead end. Empty screens nudge you toward your first capture instead of sitting blank. And privacy is built in: no login, the photo is thrown away once the app reads it, saved expenses delete themselves after thirty days, and nothing ever leaves the phone.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/error-blurry.png" alt="The blurry-photo error, offering a retake or manual entry"><figcaption>The blurry-photo error, offering a retake or manual entry</figcaption></figure>
+        </div>
+        <div class="pstep">
+          <div class="pstep-text">
+            <span class="pstep-num">7</span>
+            <h3>Multi-currency, without breaking the privacy promise</h3>
+            <p>Converting everything into one currency usually means sending data to a server, which goes against the whole idea. So live conversion is off by default, and turning it on shows a plain heads-up first: only the currency codes leave the phone, never amounts, stores, or dates. When rates can&rsquo;t be fetched, the expense stays in its original currency, gets labeled &ldquo;conversion unavailable,&rdquo; and stays out of the total until you retry or type a rate by hand. Converted amounts always show their source and date, so no number on the dashboard is a mystery.</p>
+          </div>
+          <figure class="pstep-media phone"><img src="../images/expense-snap/conversion-disclosure.png" alt="The heads-up shown before live conversion turns on"><figcaption>The heads-up shown before live conversion turns on</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · FINAL DESIGN -->
+  <section>
+    <div class="wrap">
+      <div class="intro-split">
+        <span class="section-label">Final design</span>
+        <h2>The screens.</h2>
+        <div class="intro-body prose"><p>The look is clean and simple, and it stays the same across capture, review, the dashboard, and managing your saved expenses.</p></div>
+      </div>
+      <div class="phone-grid">
+        <figure><img src="../images/expense-snap/currency-settings.png" alt="Currency settings, with live conversion off by default"><figcaption>Currency settings, with live conversion off by default</figcaption></figure>
+        <figure><img src="../images/expense-snap/conversion-unavailable.png" alt="An expense kept in its original currency when no rate is available"><figcaption>An expense kept in its original currency when no rate is available</figcaption></figure>
+        <figure><img src="../images/expense-snap/manual-rate.png" alt="Setting an exchange rate by hand for one expense"><figcaption>Setting an exchange rate by hand for one expense</figcaption></figure>
+        <figure><img src="../images/expense-snap/list-labeled.png" alt="The list flagging an expense that couldn&rsquo;t be converted"><figcaption>The list flagging an expense that couldn&rsquo;t be converted</figcaption></figure>
+        <figure><img src="../images/expense-snap/email-review.png" alt="Reviewing an expense captured from an email"><figcaption>Reviewing an expense captured from an email</figcaption></figure>
+        <figure><img src="../images/expense-snap/manual-entry.png" alt="Entering a cash expense by hand"><figcaption>Entering a cash expense by hand</figcaption></figure>
+        <figure><img src="../images/expense-snap/expense-list.png" alt="The full list of saved expenses, grouped by date"><figcaption>The full list of saved expenses, grouped by date</figcaption></figure>
+        <figure><img src="../images/expense-snap/delete-undo.png" alt="Deleting an expense, with an undo to catch mistakes"><figcaption>Deleting an expense, with an undo to catch mistakes</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · IMPACT -->
+  <section>
+    <div class="wrap">
+      <div class="row">
+        <div class="row-text prose">
+<span class="section-label">Impact</span>
+      <h2>What it set out to deliver.</h2>
+      <p>Expense Snap has no server and no tracking, on purpose, so success here is about how well the app works, not sales numbers. These are the goals the design aims at, and I&rsquo;m listing them honestly as goals, not results.</p>
+      <ul>
+        <li>A <strong>capture flow</strong> designed to take someone from opening the app to a saved expense in a single tap, with no typing at all when the photo is clean.</li>
+        <li>A <strong>way of sorting expenses</strong> that gets more accurate the more you use it, because every correction feeds the next guess.</li>
+        <li>A <strong>privacy guarantee people can feel</strong>: no accounts, no cloud, photos thrown away after they&rsquo;re read, and records that never leave the phone.</li>
+        <li>A <strong>multi-currency system</strong> that converts spending without compromising the privacy promise, and handles it gracefully when it can&rsquo;t reach live rates.</li>
+        <li>A <strong>complete, build-ready design</strong> across capture, review, the dashboard, and managing saved expenses, worked out down to the error, empty, and success screens.</li>
+      </ul>
+        </div>
+        <figure class="row-media phone"><img src="../images/expense-snap/converted-amount.png" alt="A converted expense, showing its source rate and date"><figcaption>A converted expense, showing its source rate and date</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · LEARNINGS -->
+  <section>
+    <div class="wrap prose">
+      <span class="section-label">Learnings</span>
+      <h2>What I took from it.</h2>
+      <div class="learn-grid">
+        <p><strong>Trust is a design job, especially with no server behind it.</strong> With no login and no big brand to lean on, trust had to come from the screen itself: showing what the app read, letting people fix it, and never hiding where the data lives.</p>
+        <p><strong>Turn the correction into the feature.</strong> The best moment in the design is that fixing a wrong category is also how the app learns. When the annoying action and the improving action are the same action, people actually do it.</p>
+        <p><strong>The limits made the product.</strong> Fully offline, on the phone, no accounts. Those limits removed a hundred decisions and pointed straight at a simple, private app that does one thing.</p>
+      </div>
+    </div>
+  </section>
+
+  <a class="next-project" href="../index.html#projects">
+    <div class="wrap">
+      <span class="section-label">More</span>
+      <h2>Back to all projects</h2>
+    </div>
+  </a>
+
+  <footer>
+    <div class="wrap">
+      <span class="fname">Manuel Vanegas</span>
+      <span><a href="../index.html#contact">Get in touch</a></span>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
