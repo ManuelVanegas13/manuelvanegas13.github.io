@@ -1,3 +1,3 @@
 # Manuel Portfolio
 
-My design portfolio. Live at https://ManuelVanegas13.github.io/Portfolio-Manuel-Vanegas
+My design portfolio. Live at https://manuelvanegas13.github.io
